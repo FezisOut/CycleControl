@@ -1,4 +1,4 @@
-Frame Saver — All Rights Reserved
+Cycle Control — All Rights Reserved
 
 Copyright (c) 2026 FezIsOut. All rights reserved.
 
@@ -6,7 +6,7 @@ No permission is granted to copy, modify, redistribute, sublicense, sell,
 reverse engineer, or create derivative works from this software or its source
 code without prior written permission from the copyright holder.
 
-Downloading and using an unmodified copy of Frame Saver for personal use is
+Downloading and using an unmodified copy of Cycle Control for personal use is
 permitted. All other rights are expressly reserved.
 
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
